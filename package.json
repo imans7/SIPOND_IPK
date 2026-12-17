@@ -1,0 +1,22 @@
+{
+  "name": "sipond-inti-prima-karya",
+  "version": "2.0.0",
+  "description": "SIPOND - Sistem Informasi Peminjaman Pisau Pond (PT Inti Prima Karya) - Vercel + Neon Postgres + Cloudinary",
+  "private": true,
+  "main": "index.js",
+  "engines": {
+    "node": "22.x"
+  },
+  "scripts": {
+    "dev": "node dev.js",
+    "db:migrate": "node scripts/migrate-to-neon.js",
+    "account": "node scripts/create-account.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "multer": "^2.0.2",
+    "pg": "^8.12.0",
+    "xlsx": "^0.18.5"
+  }
+}

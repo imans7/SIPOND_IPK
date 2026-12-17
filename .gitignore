@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.vercel/
+# Data lama (berisi data bisnis & hash password) - jangan di-commit
+data/*.json
